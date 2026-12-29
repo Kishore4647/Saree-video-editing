@@ -1,0 +1,3 @@
+- Fonts in `fonts/`: from Google Fonts, SIL Open Font License 1.1 (https://openfontlicense.org). Free for commercial videos. Do not sell the font files by themselves.
+- `models/yunet.onnx`: YuNet face detector, OpenCV Zoo, MIT License.
+- Downloaded by setup: AST AudioSet tagger (BSD-3-Clause), Whisper large-v3-turbo (MIT).

@@ -1,0 +1,10 @@
+# engine, models, shop details and reel history: large and private
+runtime/
+saree-reels/runtime.json
+# sample videos: too large
+demo/
+__pycache__/
+*.pyc
+# work folders and finished reels
+_reel_work/
+_reels/
